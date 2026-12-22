@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <fieldset>
+        <h1 align="center">Student Registration Form</h1>
+        <hr>
+
+        <label for="name">Name:</label>
+        <input type="text" name="name" id="name"
+               placeholder="Enter your name" required>
+        <br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email"
+               placeholder="Enter your email" required>
+        <br><br>
+
+        <label for="password">Password:</label>
+        <input type="password" name="password" id="password"
+               placeholder="Enter the password" required>
+        <br><br>
+
+        <label for="gen">Gender:</label>
+        <input type="radio" name="gen" id="gen">
+        <label for="gen">Male</label>
+        <input type="radio" name="gen" id="male">
+        <label for="male">Female</label>
+        <input type="radio" name="gen" id="female">
+        <label for="female">Others</label>
+        <br><br>
+
+        <label for="course">Course:</label>
+        <select name="course" id="course">
+            <option value="single">B.Tech</option>
+            <option value="double">M.Tech</option>
+            <option value="suite">BCA</option>
+            <option value="suite">MCA</option>
+            <option value="suite">BBA</option>
+            <option value="suite">MBA</option>
+        </select>
+        <br><br>
+
+        <label for="Phone">Phone:</label>
+        <input type="number" name="Phone" id="Phone"
+               placeholder="Enter your phone number" required>
+        <br><br>
+
+        <label for="Address">Address:</label>
+        <textarea name="Address" id="Address"></textarea>
+        <br><br>
+
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear">
+    </fieldset>
+</body>
+</html>
